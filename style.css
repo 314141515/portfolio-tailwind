@@ -1,0 +1,67 @@
+/* Custom animations */
+.reveal-left { 
+  opacity: 0; 
+  transform: translateX(-60px); 
+  transition: all 0.8s ease; 
+}
+
+.reveal-right { 
+  opacity: 0; 
+  transform: translateX(60px); 
+  transition: all 0.8s ease; 
+}
+
+.reveal-zoom { 
+  opacity: 0; 
+  transform: scale(0.9); 
+  transition: all 0.6s ease; 
+}
+
+.reveal-left.show, 
+.reveal-right.show, 
+.reveal-zoom.show { 
+  opacity: 1; 
+  transform: translate(0) scale(1); 
+}
+
+/* Project hover effects */
+.project-apple { 
+  position: relative; 
+  overflow: hidden; 
+  border-radius: 20px; 
+}
+
+.project-apple img { 
+  transition: 0.6s; 
+}
+
+.project-overlay { 
+  position: absolute; 
+  bottom: 30px;  /* Fast position */
+  left: 30px;
+  color: white; 
+  opacity: 0; 
+  transition: 0.4s;
+  z-index: 10;  /* Sikrer tekst er over billede */
+}
+
+.project-overlay h3 {
+  font-size: 1.75rem;
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+
+.project-overlay p {
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.project-apple:hover img { 
+  transform: scale(1.05); 
+  filter: brightness(70%); 
+}
+
+.project-apple:hover .project-overlay { 
+  opacity: 1; 
+}
+

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Johnny Ahmad</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=K2D:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-gray': '#F0F0F0',
+            'silver': '#B0B0B0',
+            'mine-shaft': '#3D3D3D',
+          },
+          fontFamily: {
+            'sans': ['K2D', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light-gray text-mine-shaft font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-mine-shaft">Portfolio</a>
+      
+      <button id="mobile-menu-btn" class="lg:hidden">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+      <ul id="nav-menu" class="hidden lg:flex space-x-8">
+        <li><a href="index.html" class="hover:text-black transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-black transition">About</a></li>
+        <li><a href="projects.html" class="hover:text-black transition">Projects</a></li>
+        <li><a href="contact.html" class="text-black font-semibold">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="container mx-auto px-4 py-20">
+    <div class="max-w-3xl mx-auto text-center">
+      <h1 class="text-5xl font-light mb-4 text-mine-shaft">Let's work together</h1>
+      <p class="text-xl text-mine-shaft">
+        Have a project in mind? Feel free to reach out. I'd love to hear from you.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="container mx-auto px-4 pb-20">
+    <div class="max-w-2xl mx-auto">
+      
+      <form id="contactForm" class="bg-white p-8 rounded-2xl shadow-sm">
+        
+        <!-- Name -->
+        <div class="mb-6">
+          <label for="name" class="block font-bold mb-2 text-mine-shaft">Name</label>
+          <input 
+            type="text" 
+            id="name"
+            name="name"
+            required
+            placeholder="Your name"
+            class="w-full p-4 border-2 border-light-gray rounded-lg focus:outline-none focus:border-mine-shaft transition"
+          >
+        </div>
+
+        <!-- Email -->
+        <div class="mb-6">
+          <label for="email" class="block font-bold mb-2 text-mine-shaft">Email</label>
+          <input 
+            type="email" 
+            id="email"
+            name="email"
+            required
+            placeholder="your.email@example.com"
+            class="w-full p-4 border-2 border-light-gray rounded-lg focus:outline-none focus:border-mine-shaft transition"
+          >
+        </div>
+
+        <!-- Message -->
+        <div class="mb-6">
+          <label for="message" class="block font-bold mb-2 text-mine-shaft">Message</label>
+          <textarea 
+            id="message"
+            name="message"
+            rows="6"
+            required
+            placeholder="Tell me about your project..."
+            class="w-full p-4 border-2 border-light-gray rounded-lg focus:outline-none focus:border-mine-shaft transition resize-none"
+          ></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button 
+          type="submit" 
+          class="w-full bg-black text-white py-4 rounded-lg font-bold hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+        >
+          Send Message
+        </button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="mt-12 text-center">
+        <h5 class="text-xl font-bold mb-4 text-mine-shaft">Or reach me directly</h5>
+        <p class="mb-2 text-mine-shaft">
+          <strong>Email:</strong> johnny.ahmad@example.com
+        </p>
+        <div class="mt-6 flex justify-center gap-4 text-2xl">
+          <a href="#" class="text-black hover:opacity-70 transition">𝕏</a>
+          <a href="#" class="text-black hover:opacity-70 transition">💼</a>
+          <a href="#" class="text-black hover:opacity-70 transition">📷</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="bg-silver rounded-2xl p-12 text-center">
+        <h2 class="text-4xl font-light mb-4 text-mine-shaft">Let's talk</h2>
+        <p class="mb-6 text-mine-shaft">
+          Feel free to contact me if you have any questions or want to work on a project together
+        </p>
+        <a href="contact.html">
+          <button class="bg-black text-white px-8 py-3 rounded hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+            Contact
+          </button>
+        </a>
+
+        <div class="mt-8 flex justify-center gap-4 text-2xl">
+          <a href="#" class="text-black hover:opacity-70">𝕏</a>
+          <a href="#" class="text-black hover:opacity-70">📷</a>
+          <a href="#" class="text-black hover:opacity-70">💼</a>
+        </div>
+
+        <p class="mt-6 text-sm text-gray-600">Copyright © 2026 Johnny Ahmad</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Mobile menu
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+      document.getElementById('nav-menu').classList.toggle('hidden');
+    });
+
+    // Form handling
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      
+      console.log('Form submitted:', { name, email, message });
+      
+      alert('Tak for din besked! Jeg vender tilbage hurtigst muligt.');
+      
+      this.reset();
+    });
+  </script>
+</body>
+</html>

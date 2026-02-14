@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Johnny Ahmad</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=K2D:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-gray': '#F0F0F0',
+            'silver': '#B0B0B0',
+            'mine-shaft': '#3D3D3D',
+          },
+          fontFamily: {
+            'sans': ['K2D', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light-gray text-mine-shaft font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-mine-shaft">Portfolio</a>
+      
+      <button id="mobile-menu-btn" class="lg:hidden">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+      <ul id="nav-menu" class="hidden lg:flex space-x-8">
+        <li><a href="index.html" class="hover:text-black transition">Home</a></li>
+        <li><a href="about.html" class="text-black font-semibold">About</a></li>
+        <li><a href="projects.html" class="hover:text-black transition">Projects</a></li>
+        <li><a href="contact.html" class="hover:text-black transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="container mx-auto px-4 py-20">
+    <div class="flex flex-col lg:flex-row items-center gap-12">
+      
+      <div class="lg:w-5/12 text-center">
+        <img src="images/Persona.png" class="rounded-2xl shadow-sm max-w-sm mx-auto">
+      </div>
+
+      <div class="lg:w-7/12">
+        <h1 class="text-5xl font-semibold mb-6 text-mine-shaft">
+          Building modern & user-focused web experiences
+        </h1>
+
+        <p class="text-xl leading-relaxed mb-4 text-gray-600">
+          I'm Johnny — a web developer focused on performance, backend logic and clean design.
+          I build websites and systems where UX, speed and structure work together.
+        </p>
+
+        <p class="leading-relaxed mb-6 text-gray-500">
+          My focus is full-stack development with strong backend foundations in PHP, databases
+          and API integrations, combined with modern frontend design and user experience thinking.
+        </p>
+
+        <a href="projects.html" class="inline-block bg-black text-white px-6 py-3 rounded hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+          View projects
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-light mb-12 text-mine-shaft">Skills & Technologies</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Frontend -->
+        <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <h4 class="text-xl font-bold mb-4 text-mine-shaft">Frontend Development</h4>
+          <ul class="space-y-2 text-gray-600">
+            <li>→ HTML, CSS, JavaScript</li>
+            <li>→ Vue.js, Bootstrap</li>
+            <li>→ Responsive design</li>
+          </ul>
+        </div>
+
+        <!-- Backend -->
+        <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <h4 class="text-xl font-bold mb-4 text-mine-shaft">Backend Development</h4>
+          <ul class="space-y-2 text-gray-600">
+            <li>→ PHP</li>
+            <li>→ MySQL</li>
+            <li>→ API integration</li>
+          </ul>
+        </div>
+
+        <!-- Design -->
+        <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <h4 class="text-xl font-bold mb-4 text-mine-shaft">Design & UX</h4>
+          <ul class="space-y-2 text-gray-600">
+            <li>→ Figma</li>
+            <li>→ User research & testing</li>
+            <li>→ Wireframing & prototyping</li>
+            <li>→ Style guides</li>
+          </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <h4 class="text-xl font-bold mb-4 text-mine-shaft">Tools & Other</h4>
+          <ul class="space-y-2 text-gray-600">
+            <li>→ WordPress</li>
+            <li>→ SEO optimization</li>
+            <li>→ Premiere Pro</li>
+            <li>→ Git/GitHub</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="container mx-auto px-4 py-20">
+    <h2 class="text-4xl font-light mb-12 text-mine-shaft">Experience</h2>
+
+    <div class="relative ml-8">
+      <!-- Timeline line -->
+      <div class="absolute left-2 top-0 w-0.5 h-full bg-gray-200"></div>
+
+      <!-- Timeline Item 1 -->
+      <div class="relative mb-12 pl-12">
+        <div class="absolute left-0 top-1 w-4 h-4 bg-black rounded-full"></div>
+        <div>
+          <h5 class="text-xl font-semibold mb-1 text-mine-shaft">Marketing & SEO Intern</h5>
+          <span class="text-sm text-gray-500">Kruso · 3 months</span>
+          <p class="mt-2 text-gray-600">
+            Worked with SEO-optimized content creation, video production, and website improvements 
+            for an international digital agency. Created blog posts, edited branded videos, and 
+            developed new website sections to improve search rankings.
+          </p>
+        </div>
+      </div>
+
+      <!-- Timeline Item 2 -->
+      <div class="relative pl-12">
+        <div class="absolute left-0 top-1 w-4 h-4 bg-black rounded-full"></div>
+        <div>
+          <h5 class="text-xl font-semibold mb-1 text-mine-shaft">Web Development Student</h5>
+          <span class="text-sm text-gray-500">Currently studying · 2nd semester</span>
+          <p class="mt-2 text-gray-600">
+            Developing skills in full-stack web development with focus on modern frameworks, UX design,
+            and creating performant web applications.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AI Learning Section -->
+  <section class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="bg-silver rounded-2xl p-12 text-center">
+        <h2 class="text-4xl font-light mb-4 text-mine-shaft">
+          Currently learning AI & automation
+        </h2>
+        <p class="max-w-3xl mx-auto text-mine-shaft">
+          I'm currently completing an intensive 2-month course focused on AI-driven web development,
+          automation and modern design workflows.  
+          The program covers building AI automations, designing in Figma and transforming designs
+          into fully animated and functional web experiences.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="bg-silver rounded-2xl p-12 text-center">
+        <h2 class="text-4xl font-light mb-4 text-mine-shaft">Let's talk</h2>
+        <p class="mb-6 text-mine-shaft">
+          Feel free to contact me if you have any questions or want to work on a project together
+        </p>
+        <a href="contact.html">
+          <button class="bg-black text-white px-8 py-3 rounded hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+            Contact
+          </button>
+        </a>
+
+        <div class="mt-8 flex justify-center gap-4 text-2xl">
+          <a href="#" class="text-black hover:opacity-70">𝕏</a>
+          <a href="#" class="text-black hover:opacity-70">📷</a>
+          <a href="#" class="text-black hover:opacity-70">💼</a>
+        </div>
+
+        <p class="mt-6 text-sm text-gray-600">Copyright © 2026 Johnny Ahmad</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+      document.getElementById('nav-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

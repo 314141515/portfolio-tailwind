@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Johnny Ahmad</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=K2D:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-gray': '#F0F0F0',
+            'silver': '#B0B0B0',
+            'mine-shaft': '#3D3D3D',
+          },
+          fontFamily: {
+            'sans': ['K2D', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light-gray text-mine-shaft font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-mine-shaft">Portfolio</a>
+      
+      <button id="mobile-menu-btn" class="lg:hidden">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+      <ul id="nav-menu" class="hidden lg:flex space-x-8">
+        <li><a href="index.html" class="hover:text-black transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-black transition">About</a></li>
+        <li><a href="projects.html" class="text-black font-semibold">Projects</a></li>
+        <li><a href="contact.html" class="hover:text-black transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="container mx-auto px-4 py-20">
+    <h1 class="text-5xl font-light mb-4 text-mine-shaft">My Projects</h1>
+    <p class="text-xl text-mine-shaft">
+      A collection of my recent work in web development, design, and UX
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section class="container mx-auto px-4 pb-20">
+
+    <!-- Project 1: Køreskole -->
+    <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+      <div class="flex flex-col lg:flex-row items-center gap-8">
+        
+        <div class="lg:w-5/12">
+          <img src="images/Mountain2.png" 
+               alt="Campus Køge" 
+               class="w-full rounded-xl shadow-sm"
+               style="aspect-ratio: 16/10; object-fit: cover;">
+          <p class="text-sm text-gray-500 mt-2">Campus Køge</p>
+        </div>
+
+        <div class="lg:w-7/12">
+          <h2 class="text-3xl font-bold mb-6 text-mine-shaft">
+            Online Bookingsystem for Køreskole
+          </h2>
+
+          <div class="mb-8">
+            <h6 class="font-bold mb-2 text-mine-shaft">Om projektet</h6>
+            <p class="text-gray-600">
+              Et moderne bookingsystem hvor elever kan booke køretimer og håndtere betalinger online. 
+              Systemet forebygger dobbeltbooking og gør køreskolen mere digital.
+            </p>
+          </div>
+
+          <div class="mb-8">
+            <h6 class="font-bold mb-2 text-mine-shaft">Min rolle</h6>
+            <p class="text-gray-600">
+              Udviklede backend i PHP og databaseintegration. Designede brugerrejsen for en intuitiv bookingoplevelse.
+            </p>
+          </div>
+
+          <div>
+            <h6 class="font-bold mb-3 text-mine-shaft">Teknologier</h6>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">PHP</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">Bootstrap</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">JavaScript</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">MySQL</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">Figma</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Project 2: Kruso -->
+    <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+      <div class="flex flex-col lg:flex-row items-center gap-8">
+        
+        <div class="lg:w-5/12">
+          <img src="images/Kruso.png" 
+               alt="Kruso" 
+               class="w-full rounded-xl shadow-sm"
+               style="aspect-ratio: 16/10; object-fit: cover;">
+          <p class="text-sm text-gray-500 mt-2">Kruso</p>
+        </div>
+
+        <div class="lg:w-7/12">
+          <h2 class="text-3xl font-bold mb-6 text-mine-shaft">
+            Digital Marketing & SEO (Kruso)
+          </h2>
+
+          <div class="mb-8">
+            <h6 class="font-bold mb-2 text-mine-shaft">Om projektet</h6>
+            <p class="text-gray-600">
+              Praktikophold med SEO, video og websiteforbedringer med fokus på bæredygtighed og digital kommunikation.
+            </p>
+          </div>
+
+          <div class="mb-8">
+            <h6 class="font-bold mb-2 text-mine-shaft">Min rolle</h6>
+            <p class="text-gray-600">
+              SEO-indhold, video produktion, accessibility arbejde og FAQ/PIM udvikling.
+            </p>
+          </div>
+
+          <div>
+            <h6 class="font-bold mb-3 text-mine-shaft">Teknologier</h6>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">WordPress</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">Premiere Pro</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">Canva</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">SEO</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Project 3: Green Future -->
+    <div class="bg-white rounded-2xl p-8 shadow-sm mb-8">
+      <div class="flex flex-col lg:flex-row items-center gap-8">
+        
+        <div class="lg:w-5/12">
+          <img src="images/GreenFuture.png" 
+               alt="Grøn Fremtid" 
+               class="w-full rounded-xl shadow-sm"
+               style="aspect-ratio: 16/10; object-fit: cover;">
+          <p class="text-sm text-gray-500 mt-2">Grøn Fremtid</p>
+        </div>
+
+        <div class="lg:w-7/12">
+          <h2 class="text-3xl font-bold mb-6 text-mine-shaft">
+            Biodiversitets Informationsplatform
+          </h2>
+
+          <div class="mb-8">
+            <h6 class="font-bold mb-2 text-mine-shaft">Om projektet</h6>
+            <p class="text-gray-600">
+              SPA platform der gør biodiversitetsinformation tilgængelig med fokus på navigation og UX.
+            </p>
+          </div>
+
+          <div class="mb-8">
+            <h6 class="font-bold mb-2 text-mine-shaft">Min rolle</h6>
+            <p class="text-gray-600">
+              UX/UI research, styleguide, mockups og iteration i Figma.
+            </p>
+          </div>
+
+          <div>
+            <h6 class="font-bold mb-3 text-mine-shaft">Teknologier</h6>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">Vue 3</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">JavaScript</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">CSS</span>
+              <span class="px-4 py-2 border border-gray-300 rounded-lg text-sm text-mine-shaft bg-transparent">Figma</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="bg-silver rounded-2xl p-12 text-center">
+        <h2 class="text-4xl font-light mb-4 text-mine-shaft">Let's talk</h2>
+        <p class="mb-6 text-mine-shaft">
+          Feel free to contact me if you have any questions or want to work on a project together
+        </p>
+        <a href="contact.html">
+          <button class="bg-black text-white px-8 py-3 rounded hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+            Contact
+          </button>
+        </a>
+
+        <div class="mt-8 flex justify-center gap-4 text-2xl">
+          <a href="#" class="text-black hover:opacity-70">𝕏</a>
+          <a href="#" class="text-black hover:opacity-70">📷</a>
+          <a href="#" class="text-black hover:opacity-70">💼</a>
+        </div>
+
+        <p class="mt-6 text-sm text-gray-600">Copyright © 2026 Johnny Ahmad</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+      document.getElementById('nav-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
