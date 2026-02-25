@@ -1,4 +1,4 @@
-/* Custom animations */
+
 .reveal-left { 
   opacity: 0; 
   transform: translateX(-60px); 
@@ -24,7 +24,7 @@
   transform: translate(0) scale(1); 
 }
 
-/* Project hover effects */
+
 .project-apple { 
   position: relative; 
   overflow: hidden; 
@@ -37,12 +37,12 @@
 
 .project-overlay { 
   position: absolute; 
-  bottom: 30px;  /* Fast position */
+  bottom: 30px;  
   left: 30px;
   color: white; 
   opacity: 0; 
   transition: 0.4s;
-  z-index: 10;  /* Sikrer tekst er over billede */
+  z-index: 10;  
 }
 
 .project-overlay h3 {

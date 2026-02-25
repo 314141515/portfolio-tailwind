@@ -4,15 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Johnny Ahmad - Portfolio</title>
-  
-  <!-- Google Fonts -->
+
+
   <link href="https://fonts.googleapis.com/css2?family=K2D:wght@300;400;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Tailwind CSS CDN -->
+
+
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="style.css">
-  
-  <!-- Custom Config -->
+
+
   <script>
     tailwind.config = {
       theme: {
@@ -30,22 +29,24 @@
     }
   </script>
 
+
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body class="bg-light-gray text-mine-shaft font-sans">
 
-  <!-- Navbar -->
+
   <nav class="bg-white shadow-sm">
     <div class="container mx-auto px-4 py-4 flex justify-between items-center">
       <a href="index.html" class="text-xl font-bold text-mine-shaft">Portfolio</a>
-      
-      <!-- Mobile menu button -->
+
       <button id="mobile-menu-btn" class="lg:hidden">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>
       </button>
 
-      <!-- Nav links -->
       <ul id="nav-menu" class="hidden lg:flex space-x-8">
         <li><a href="index.html" class="hover:text-black transition">Home</a></li>
         <li><a href="about.html" class="hover:text-black transition">About</a></li>
@@ -55,11 +56,11 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
+
   <section class="container mx-auto px-4 py-20">
     <div class="flex flex-col lg:flex-row items-center gap-8">
       <div class="lg:w-1/2 reveal-left">
-        <h1 class="text-5xl lg:text-6xl font-light mb-4 text-mine-shaft">I'M JOHNNY</h1>
+        <h1 class="text-5xl lg:text-6xl font-light mb-4 text-mine-shaft">I'M Khalid</h1>
         <p class="text-xl mb-6 text-mine-shaft">
           Web developer with a focus on performance, design and UX experience
         </p>
@@ -73,12 +74,13 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
+
 <section class="container mx-auto px-4 py-20">
   <h2 class="text-4xl font-light mb-12 text-mine-shaft">Projects</h2>
 
   <div class="space-y-8">
-<!-- Big project -->
+
+
 <a href="projects.html" class="relative block rounded-3xl overflow-hidden group h-[600px] mb-8">
   <img src="images/Mountain2.png"
        class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105 group-hover:brightness-75">
@@ -91,7 +93,7 @@
 
 <div class="grid lg:grid-cols-2 gap-8">
 
-  <!-- Kruso -->
+
   <a href="projects.html" class="relative block rounded-3xl overflow-hidden group h-[520px]">
     <img src="images/Kruso.png"
          class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105 group-hover:brightness-75">
@@ -102,7 +104,7 @@
     </div>
   </a>
 
-  <!-- Green Future -->
+
   <a href="projects.html" class="relative block rounded-3xl overflow-hidden group h-[520px]">
     <img src="images/GreenFuture.png"
          class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105 group-hover:brightness-75">
@@ -118,7 +120,7 @@
   </div>
 </section>
 
-  <!-- About Preview -->
+
   <section class="container mx-auto px-4 py-20">
     <div class="flex flex-col lg:flex-row items-center gap-12 justify-center">
       <div class="lg:w-5/12 text-center">
@@ -129,15 +131,9 @@
         <h2 class="text-4xl font-semibold mb-6 text-mine-shaft">About me</h2>
         
         <p class="text-xl leading-relaxed mb-4 text-gray-600">
-          I design and build websites that feel as good as they look.
-          As a web developer focused on performance and UX psychology,
-          I create digital experiences where speed, structure and user
-          flow work together seamlessly.
-        </p>
-
-        <p class="leading-relaxed mb-6 text-gray-500">
-          My goal is simple — build modern websites that not only look
-          clean, but convert and feel effortless to use.
+        I build modern web experiences that feel as good as they look. 
+        By combining fast performance with UX psychology, I create digital 
+        solutions where structure and usability always go hand in hand.
         </p>
 
         <a href="about.html" class="text-mine-shaft font-medium">
@@ -147,9 +143,9 @@
     </div>
   </section>
 
-  <!-- Tech Stack -->
+
   <section class="container mx-auto px-4 py-20 text-center">
-    <h2 class="text-4xl font-light mb-12 text-mine-shaft">Tech stack</h2>
+    <h2 class="text-4xl font-light mb-12 text-mine-shaft">Solution stack</h2>
 
     <div class="grid grid-cols-2 lg:grid-cols-3 gap-6 max-w-3xl mx-auto">
       <div class="bg-white p-6 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 reveal-zoom">
@@ -169,7 +165,7 @@
     </div>
   </section>
 
-  <!-- Footer -->
+
   <footer class="py-20">
     <div class="container mx-auto px-4">
       <div class="bg-silver rounded-2xl p-12 text-center">
@@ -193,25 +189,5 @@
       </div>
     </div>
   </footer>
-
-  <!-- Scripts -->
-  <script>
-    // Mobile menu
-    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-      document.getElementById('nav-menu').classList.toggle('hidden');
-    });
-
-    // Scroll animations
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if(entry.isIntersecting) {
-          entry.target.classList.add("show");
-        }
-      });
-    }, {threshold: 0.15});
-
-    document.querySelectorAll(".reveal-left, .reveal-right, .reveal-zoom")
-      .forEach(el => observer.observe(el));
-  </script>
 </body>
 </html>
